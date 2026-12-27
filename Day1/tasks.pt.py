@@ -8,3 +8,11 @@ print('5. bake at 200 degrees C for 30 minutes')
 print('hello world\nhello world')
 
 print('hello' + ' vaiga')
+
+print('hello world')
+
+input('what is your  name : ')
+
+print('hello '+ input('what is your name'))
+
+print('hello ' + input('what is your name :')+ '!')
