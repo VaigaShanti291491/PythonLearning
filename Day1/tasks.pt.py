@@ -4,3 +4,7 @@ print('2. knead the dough for 10 minutes')
 print('3. add 3g of salt')
 print('4. leave to rise for 2 hours')
 print('5. bake at 200 degrees C for 30 minutes')
+
+print('hello world\nhello world')
+
+print('hello' + ' vaiga')
