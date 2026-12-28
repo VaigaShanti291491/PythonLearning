@@ -183,8 +183,8 @@
   {
    "metadata": {
     "ExecuteTime": {
-     "end_time": "2026-12-27T18:39:13.824066Z",
-     "start_time": "2026-12-27T18:39:09.557456Z"
+     "end_time": "2026-12-28T18:03:08.241362Z",
+     "start_time": "2026-12-28T18:03:02.091366Z"
     }
    },
    "cell_type": "code",
@@ -197,12 +197,12 @@
        "'vaiga'"
       ]
      },
-     "execution_count": 17,
+     "execution_count": 3,
      "metadata": {},
      "output_type": "execute_result"
     }
    ],
-   "execution_count": 17
+   "execution_count": 3
   },
   {
    "metadata": {},
@@ -311,18 +311,34 @@
    ],
    "execution_count": 35,
    "source": [
-    "name = input('what is your name?')\n",
+    "name = input('what is your name?'\n",
     "print(len(name))"
    ],
    "id": "d22fe047747f69a5"
   },
   {
-   "metadata": {},
+   "metadata": {
+    "ExecuteTime": {
+     "end_time": "2026-12-28T18:30:26.302838Z",
+     "start_time": "2026-12-28T18:30:22.531044Z"
+    }
+   },
    "cell_type": "code",
-   "outputs": [],
-   "source": "",
+   "source": [
+    "age = int(input('what is your age'))\n",
+    "print(age)"
+   ],
    "id": "89c1c6da600e192e",
-   "execution_count": null
+   "outputs": [
+    {
+     "name": "stdout",
+     "output_type": "stream",
+     "text": [
+      "15\n"
+     ]
+    }
+   ],
+   "execution_count": 4
   },
   {
    "metadata": {},
